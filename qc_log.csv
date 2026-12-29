@@ -1,0 +1,5 @@
+ligne_brute,lab,image,condition,metric,value,probleme,decision
+8,Northbridge,IHC_NEG_01.tif,Negative,dab_area_pct,0.138,doublon exact,supprimé (première occurrence conservée)
+27,Westhaven,IHC_NEG_02.tif,Negative,dab_area_pct,0.0,doublon exact,supprimé (première occurrence conservée)
+17,Northbridge,IHC_NEG_02.tif,Negative,dab_area_pct,,valeur manquante,"exclue, non imputée"
+11,Westhaven,IHC_TRT_03.tif,Treated,dab_area_pct,140.0,"hors plage [0, 100]",exclue (valeur impossible)
